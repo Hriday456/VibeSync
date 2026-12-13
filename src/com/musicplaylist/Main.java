@@ -345,7 +345,6 @@ public class Main {
             if (!saved) Files.deleteIfExists(Path.of(audio.path()));
         }
     }
-
     private static void showSongs() throws SQLException {
         printSongs(songDAO.getAll());
     }
