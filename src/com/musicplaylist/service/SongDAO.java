@@ -1,13 +1,10 @@
 
 package com.musicplaylist.service;
-
 import com.musicplaylist.db.DBConnection;
 import com.musicplaylist.model.Song;
-
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
-
 public class SongDAO {
 
     // Check duplicate song

@@ -13,10 +13,8 @@ public class HistoryDAO {
     public void record(int songId) throws SQLException {
 
         String sql = "INSERT INTO play_history(song_id) VALUES(?)";
-
         try (Connection c = DBConnection.getConnection();
              PreparedStatement p = c.prepareStatement(sql)) {
-
             p.setInt(1, songId);
             p.executeUpdate();
         }

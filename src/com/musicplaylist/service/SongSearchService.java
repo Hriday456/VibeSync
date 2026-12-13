@@ -25,7 +25,6 @@ public class SongSearchService {
                 return artistResult;
             }
         });
-
         return result;
     }
 }

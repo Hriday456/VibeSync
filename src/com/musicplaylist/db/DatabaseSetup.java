@@ -1,7 +1,5 @@
 package com.musicplaylist.db;
-
 import java.sql.*;
-
 public class DatabaseSetup {
     public static void createTables() throws SQLException {
         try (Connection c = DBConnection.getConnection();
